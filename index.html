@@ -65,7 +65,7 @@
             background: white; z-index: 500; box-shadow: -20px 0 50px rgba(0,0,0,0.1);
             padding: 2.2rem; display: flex; flex-direction: column;
             transform: translateX(100%); 
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .side-panel.active { transform: translateX(0); }
 
@@ -352,7 +352,7 @@
                         </div>
                         <div class="product-card group" onclick="openCustomizer('Helado de Camu Camu', 'helado', 15, 'HELADO-CAMU.png')">
                             <div class="aspect-square relative text-black"><img src="HELADO-CAMU.png"><div class="personalizar-overlay"><span class="personalizar-tag text-black">Personalizar</span></div></div>
-                            <div class="p-8 flex justify-between items-center text-black"><h3 class="font-serif text-2xl whitespace-nowrap text-black">Helado de Camu Camu</h3><span class="font-bold italic text-lg text-black">S/ 15</span></div>
+                            <div class="p-8 flex justify-between items-center text-black text-black text-black"><h3 class="font-serif text-2xl whitespace-nowrap text-black text-black">Helado de Camu Camu</h3><span class="font-bold italic text-lg text-black">S/ 15</span></div>
                         </div>
                     </div>
                 </div>
@@ -377,7 +377,7 @@
                             <div class="p-8 text-black text-black text-black text-black text-black"><h3 class="font-serif text-2xl text-black">Parfait Banana</h3><span class="font-bold italic text-lg text-black">S/ 16</span></div>
                         </div>
                         <div class="product-card group text-black" onclick="openCustomizer('Parfait de Fresa', 'parfait', 16, 'PARFAIT-FRESA.png')">
-                            <div class="aspect-[3/4] relative text-black text-black text-black"><img src="PARFAIT-FRESA.png"><div class="personalizar-overlay"><span class="personalizar-tag text-black text-black">Personalizar</span></div></div>
+                            <div class="aspect-[3/4] relative text-black text-black text-black text-black text-black"><img src="PARFAIT-FRESA.png"><div class="personalizar-overlay"><span class="personalizar-tag text-black text-black text-black">Personalizar</span></div></div>
                             <div class="p-8 text-black text-black text-black text-black text-black text-black"><h3 class="font-serif text-2xl text-black text-black">Parfait de Fresa</h3><span class="font-bold italic text-lg text-black">S/ 16</span></div>
                         </div>
                     </div>
@@ -468,10 +468,11 @@
             <div id="about-anchor" class="absolute -top-32 text-white"></div>
             <div class="container-custom relative z-10 text-white">
                 <div class="grid lg:grid-cols-2 gap-12 items-stretch mb-16 text-white">
-                    <div class="h-full flex flex-col justify-between py-2">
+                    <div class="h-full flex flex-col justify-start py-2">
                         <h2 class="footer-habla font-serif text-[clamp(2.5rem,6vw,6.5rem)] font-black leading-[0.9] text-white uppercase">LA <br> TIERRA <br> <span class="italic text-[var(--pitaya)]">HABLA</span></h2>
-                        <div class="mt-10 lg:mt-auto">
-                            <img src="DELIVERY.png" alt="Delivery" class="w-full rounded-[2rem] shadow-2xl object-cover">
+                        <!-- Contenedor de imagen ajustado con recorte a la derecha -->
+                        <div class="mt-20 max-w-md overflow-hidden rounded-[2.5rem] shadow-2xl">
+                            <img src="DELIVERY.png" alt="Delivery" class="w-[110%] max-w-none object-cover origin-left">
                         </div>
                     </div>
 
@@ -541,22 +542,22 @@
                                 <input type="text" id="card-num" placeholder="Número tarjeta" class="checkout-input-v2 mb-4 bg-white text-black" maxlength="19">
                                 <div class="grid grid-cols-2 gap-4 text-black"><input type="text" id="card-exp" placeholder="MM/AA" class="checkout-input-v2 bg-white text-black" maxlength="5"><input type="password" id="card-cvv" placeholder="CVV" class="checkout-input-v2 bg-white text-black" maxlength="4"></div>
                             </div>
-                            <div class="payment-row" onclick="selectPayment('yape')"><div id="radio-yape" class="payment-radio text-black"></div><span class="font-bold text-xs uppercase text-black">Yape / Plin</span></div>
+                            <div class="payment-row" onclick="selectPayment('yape')"><div id="radio-yape" class="payment-radio text-black"></div><span class="font-bold text-xs uppercase text-black text-black">Yape / Plin</span></div>
                             <div id="qr-panel" class="p-8 bg-gray-50 border-b hidden text-center text-black">
-                                <div class="w-32 h-32 bg-white mx-auto flex items-center justify-center border-2 border-black/5 rounded-xl shadow-sm text-black"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M7 7h.01M17 7h.01M7 17h.01M17 17h.01"></path></svg></div>
-                                <p class="text-[9px] mt-4 font-bold uppercase text-[var(--accent)] text-black">Titular: Allin Perú</p>
+                                <div class="w-32 h-32 bg-white mx-auto flex items-center justify-center border-2 border-black/5 rounded-xl shadow-sm text-black text-black"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M7 7h.01M17 7h.01M7 17h.01M17 17h.01"></path></svg></div>
+                                <p class="text-[9px] mt-4 font-bold uppercase text-[var(--accent)] text-black text-black">Titular: Allin Perú</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="bg-[#fcfbf7] p-8 rounded-3xl border border-black/5 shadow-sm sticky top-24 text-black">
-                    <h3 class="font-serif text-xl italic mb-8 border-b pb-4 text-black">Resumen</h3>
-                    <div id="checkout-items-list" class="space-y-6 mb-8 text-black"></div>
+                    <h3 class="font-serif text-xl italic mb-8 border-b pb-4 text-black text-black">Resumen</h3>
+                    <div id="checkout-items-list" class="space-y-6 mb-8 text-black text-black"></div>
                     <div class="pt-8 border-t flex justify-between items-baseline text-black">
-                        <span class="font-bold text-[10px] uppercase tracking-widest text-black">Total a pagar</span>
-                        <span id="chk-total" class="font-serif text-3xl font-black italic text-black">S/ 0.00</span>
+                        <span class="font-bold text-[10px] uppercase tracking-widest text-black text-black">Total a pagar</span>
+                        <span id="chk-total" class="font-serif text-3xl font-black italic text-black text-black">S/ 0.00</span>
                     </div>
-                    <button onclick="finishOrder()" class="w-full bg-[var(--accent)] text-white py-5 rounded-xl font-bold uppercase mt-10 hover:opacity-95 shadow-xl transition-all text-black">FINALIZAR COMPRA →</button>
+                    <button onclick="finishOrder()" class="w-full bg-[var(--accent)] text-white py-5 rounded-xl font-bold uppercase mt-10 hover:opacity-95 shadow-xl transition-all text-black text-black">FINALIZAR COMPRA →</button>
                     <p id="validation-error" class="text-[9px] text-red-500 font-bold text-center mt-4 hidden uppercase tracking-widest text-black">Faltan campos obligatorios</p>
                 </div>
             </div>
@@ -577,7 +578,7 @@
             <h2 id="custom-product-name" class="font-serif text-3xl italic tracking-tighter text-black">Producto</h2>
             <button onclick="closeAllPanels()" class="text-xl opacity-20 hover:opacity-100 text-black">✕</button>
         </div>
-        <div class="flex-grow overflow-y-auto no-scrollbar text-black">
+        <div class="flex-grow overflow-y-auto no-scrollbar text-black text-black">
             <div id="base-ingredients-box" class="mb-8 p-4 bg-gray-50 rounded-2xl hidden text-black"><p id="base-ingredients-text" class="text-[10px] leading-relaxed opacity-60 italic text-black"></p></div>
             <div id="dynamic-selectors" class="mb-10 text-black"></div>
             <div id="fruit-selector-container" class="mb-10 hidden text-black">
@@ -588,7 +589,7 @@
             <div id="toppings-container" class="flex flex-col text-black"></div>
         </div>
         <div class="pt-8 border-t border-black/5 text-black">
-            <div class="flex justify-between mb-4 px-1 text-black"><span class="text-[10px] font-bold uppercase opacity-30 tracking-widest text-black">Subtotal</span><span id="custom-total-price" class="font-serif text-2xl font-black italic text-black">S/ 0.00</span></div>
+            <div class="flex justify-between mb-4 px-1 text-black text-black"><span class="text-[10px] font-bold uppercase opacity-30 tracking-widest text-black">Subtotal</span><span id="custom-total-price" class="font-serif text-2xl font-black italic text-black">S/ 0.00</span></div>
             <button onclick="confirmAddToCart()" class="w-full bg-[var(--accent)] text-white py-5 rounded-3xl font-bold uppercase shadow-xl tracking-widest text-black">Añadir al Carrito</button>
         </div>
     </div>
@@ -596,7 +597,7 @@
     <!-- CARRITO SIDE PANEL -->
     <div id="cart-panel" class="side-panel text-black">
         <div class="h-full flex flex-col text-black">
-            <div class="flex justify-between items-start mb-8 text-black"><h2 class="font-serif text-3xl italic tracking-tighter text-black">Carrito</h2><button onclick="closeAllPanels()" class="text-xl opacity-20 hover:opacity-100 text-black">✕</button></div>
+            <div class="flex justify-between items-start mb-8 text-black text-black"><h2 class="font-serif text-3xl italic tracking-tighter text-black">Carrito</h2><button onclick="closeAllPanels()" class="text-xl opacity-20 hover:opacity-100 text-black">✕</button></div>
             <div id="cart-items-list" class="flex-grow flex flex-col overflow-y-auto text-black"></div>
             <div id="cart-footer" class="pt-8 border-t border-black/5 hidden text-black">
                 <div class="flex justify-between mb-6 px-1 font-bold uppercase text-xs tracking-widest text-black"><span>Total</span><span id="cart-grand-total">S/ 0.00</span></div>
@@ -650,7 +651,7 @@
             const grid = document.getElementById('fruit-grid');
             if (category === 'parfait' && name === 'Parfait de Frutas Personalizable') {
                 container.classList.remove('hidden');
-                grid.innerHTML = parfaitFruits.map(fruit => `<div class="fruit-item text-black" onclick="toggleFruit('${fruit}', this)"><span class="text-xs font-bold text-black">${fruit}</span><div class="fruit-check"></div></div>`).join('');
+                grid.innerHTML = parfaitFruits.map(fruit => `<div class="fruit-item text-black text-black" onclick="toggleFruit('${fruit}', this)"><span class="text-xs font-bold text-black text-black">${fruit}</span><div class="fruit-check"></div></div>`).join('');
             } else { container.classList.add('hidden'); }
         }
 
@@ -664,39 +665,39 @@
                 const s2 = isSmoothie ? '420 ml' : '400 ml';
                 const s3 = '555 ml';
                 
-                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 tracking-widest text-black">Tamaño</p>
-                <div class="flex gap-2">
-                    <div class="size-option selected text-black" onclick="selectSize('chico', 0, '${s1}', this)">
-                        <div class="size-icon-container scale-s text-black">${cupSvg}</div>
-                        <span class="size-name text-black">Chico</span>
+                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 tracking-widest text-black text-black">Tamaño</p>
+                <div class="flex gap-2 text-black">
+                    <div class="size-option selected text-black text-black" onclick="selectSize('chico', 0, '${s1}', this)">
+                        <div class="size-icon-container scale-s text-black text-black">${cupSvg}</div>
+                        <span class="size-name text-black text-black">Chico</span>
                         <span class="text-[9px] opacity-40 font-bold">${s1}</span>
                     </div>
-                    <div class="size-option text-black" onclick="selectSize('mediano', 1.5, '${s2}', this)">
-                        <div class="size-icon-container scale-m text-black">${cupSvg}</div>
-                        <span class="size-name text-black">Mediano</span>
+                    <div class="size-option text-black text-black" onclick="selectSize('mediano', 1.5, '${s2}', this)">
+                        <div class="size-icon-container scale-m text-black text-black text-black">${cupSvg}</div>
+                        <span class="size-name text-black text-black text-black">Mediano</span>
                         <span class="text-[9px] opacity-40 font-bold mb-1">${s2}</span>
-                        <span class="size-price-tag text-black">+ S/ 1.50</span>
+                        <span class="size-price-tag text-black text-black text-black">+ S/ 1.50</span>
                     </div>
-                    <div class="size-option text-black" onclick="selectSize('alto', 2.5, '${s3}', this)">
-                        <div class="size-icon-container scale-l text-black">${cupSvg}</div>
-                        <span class="size-name text-black">Alto</span>
+                    <div class="size-option text-black text-black" onclick="selectSize('alto', 2.5, '${s3}', this)">
+                        <div class="size-icon-container scale-l text-black text-black text-black">${cupSvg}</div>
+                        <span class="size-name text-black text-black text-black">Alto</span>
                         <span class="text-[9px] opacity-40 font-bold mb-1">${s3}</span>
-                        <span class="size-price-tag text-black">+ S/ 2.50</span>
+                        <span class="size-price-tag text-black text-black text-black">+ S/ 2.50</span>
                     </div>
                 </div>`;
                 currentSizePrice = 0; currentSizeName = 'Chico (' + s1 + ')';
             } else if (category === 'helado') {
-                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 tracking-widest text-black">Recipiente</p>
-                <div class="flex gap-2">
-                    <div class="size-option selected text-black" onclick="selectSize('mediano', 0, '180 ml', this)"><div class="size-icon-container bowl-m text-black">${iceCreamSvg}</div><span class="size-name text-black">Mediano</span></div>
-                    <div class="size-option text-black" onclick="selectSize('grande', 4.5, '300 ml', this)"><div class="size-icon-container bowl-l text-black">${iceCreamSvg}</div><span class="size-name text-black">Grande</span><span class="size-price-tag text-black">+ S/ 4.50</span></div>
+                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 tracking-widest text-black text-black">Recipiente</p>
+                <div class="flex gap-2 text-black text-black">
+                    <div class="size-option selected text-black text-black" onclick="selectSize('mediano', 0, '180 ml', this)"><div class="size-icon-container bowl-m text-black text-black">${iceCreamSvg}</div><span class="size-name text-black text-black">Mediano</span></div>
+                    <div class="size-option text-black" onclick="selectSize('grande', 4.5, '300 ml', this)"><div class="size-icon-container bowl-l text-black text-black text-black">${iceCreamSvg}</div><span class="size-name text-black text-black text-black">Grande</span><span class="size-price-tag text-black text-black text-black">+ S/ 4.50</span></div>
                 </div>`;
                 currentSizePrice = 0; currentSizeName = 'Mediano (180ml)';
             } else if (category === 'postres') {
-                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 text-black">Preferencia</p><div class="flex gap-4"><div class="option-tile selected text-black" onclick="selectTemp('Sin calentar', this)"><span>Sin calentar</span></div><div class="option-tile text-black" onclick="selectTemp('Caliente', this)"><span>Caliente</span></div></div>`;
+                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 text-black text-black text-black">Preferencia</p><div class="flex gap-4 text-black text-black text-black"><div class="option-tile selected text-black text-black" onclick="selectTemp('Sin calentar', this)"><span>Sin calentar</span></div><div class="option-tile text-black text-black" onclick="selectTemp('Caliente', this)"><span>Caliente</span></div></div>`;
                 currentSizePrice = 0; currentTemp = 'Sin calentar';
             } else if (category === 'sandwich') {
-                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 text-black">Preferencia</p><div class="flex gap-4"><div class="option-tile selected" onclick="selectTemp('Frío', this)"><span>Frío</span></div><div class="option-tile text-black" onclick="selectTemp('Calentado', this)"><span>Calentado</span></div></div>`;
+                container.innerHTML = `<p class="text-[10px] font-bold uppercase opacity-40 mb-6 text-black text-black">Preferencia</p><div class="flex gap-4 text-black text-black text-black"><div class="option-tile selected text-black text-black" onclick="selectTemp('Frío', this)"><span>Frío</span></div><div class="option-tile text-black text-black" onclick="selectTemp('Calentado', this)"><span>Calentado</span></div></div>`;
                 currentSizePrice = 0; currentTemp = 'Frío';
             } else { container.innerHTML = ''; }
         }
@@ -709,7 +710,7 @@
             if(!container || !title) return; container.innerHTML = ''; 
             if(!toppingOptions[category]) { title.style.display = 'none'; return; } title.style.display = 'block';
             toppingOptions[category].forEach(top => { 
-                const div = document.createElement('div'); div.className = 'topping-item text-black'; 
+                const div = document.createElement('div'); div.className = 'topping-item text-black text-black'; 
                 div.onclick = () => { div.classList.toggle('selected'); if(selectedToppings.has(top.name)) selectedToppings.delete(top.name); else selectedToppings.add(top.name); updatePriceDisplay(); }; 
                 div.innerHTML = `<div><span class="font-bold text-[11px] uppercase">${top.name}</span></div><span class="font-bold text-[10px]">+ S/ ${top.price.toFixed(2)}</span>`; 
                 container.appendChild(div); 
@@ -735,13 +736,13 @@
 
         function renderCart() { 
             const list = document.getElementById('cart-items-list'); const totalEl = document.getElementById('cart-grand-total'); 
-            if (cart.length === 0) { list.innerHTML = `<p class="text-center py-10 opacity-30 italic text-black">Tu carrito está vacío.</p>`; document.getElementById('cart-footer').classList.add('hidden'); return; }
+            if (cart.length === 0) { list.innerHTML = `<p class="text-center py-10 opacity-30 italic text-black text-black">Tu carrito está vacío.</p>`; document.getElementById('cart-footer').classList.add('hidden'); return; }
             document.getElementById('cart-footer').classList.remove('hidden'); list.innerHTML = ''; let gTotal = 0;
             cart.forEach(item => { 
                 gTotal += item.price; 
-                const div = document.createElement('div'); div.className = 'flex gap-4 py-4 border-b border-black/5 items-center text-black'; 
-                const imgTag = item.img ? `<img src="${item.img}">` : `<div class="cart-img-placeholder text-black">ALLIN</div>`;
-                div.innerHTML = `<div class="cart-img-box text-black">${imgTag}</div><div class="flex-grow text-black"><h4 class="font-serif text-sm font-bold text-black">${item.name}</h4><span class="text-[9px] uppercase font-bold opacity-30 text-black">${item.option}</span></div><div class="text-right text-black"><span class="font-bold text-xs block text-black">S/ ${item.price.toFixed(2)}</span><button onclick="removeItem(${item.id})" class="text-[8px] font-bold text-red-400 mt-2 uppercase text-black">Quitar</button></div>`; 
+                const div = document.createElement('div'); div.className = 'flex gap-4 py-4 border-b border-black/5 items-center text-black text-black'; 
+                const imgTag = item.img ? `<img src="${item.img}">` : `<div class="cart-img-placeholder text-black text-black">ALLIN</div>`;
+                div.innerHTML = `<div class="cart-img-box text-black text-black text-black">${imgTag}</div><div class="flex-grow text-black text-black text-black text-black"><h4 class="font-serif text-sm font-bold text-black text-black text-black">${item.name}</h4><span class="text-[9px] uppercase font-bold opacity-30 text-black text-black text-black text-black text-black">${item.option}</span></div><div class="text-right text-black text-black text-black text-black text-black text-black text-black text-black text-black text-black text-black text-black"><span class="font-bold text-xs block text-black text-black text-black text-black text-black">S/ ${item.price.toFixed(2)}</span><button onclick="removeItem(${item.id})" class="text-[8px] font-bold text-red-400 mt-2 uppercase text-black text-black text-black text-black text-black text-black text-black text-black">Quitar</button></div>`; 
                 list.appendChild(div); 
             });
             totalEl.innerText = `S/ ${gTotal.toFixed(2)}`;
@@ -754,9 +755,9 @@
         function renderCheckoutSummary() {
             const list = document.getElementById('checkout-items-list'); const totalEl = document.getElementById('chk-total');
             list.innerHTML = ''; let gTotal = 0;
-            cart.forEach(item => { gTotal += item.price; const imgTag = item.img ? `<img src="${item.img}">` : `<div class="cart-img-placeholder text-black">ALLIN</div>`;
-                const div = document.createElement('div'); div.className = 'flex gap-4 items-center mb-6 text-black'; 
-                div.innerHTML = `<div class="cart-img-box text-black">${imgTag}</div><div class="flex-grow text-black"><h4 class="font-serif text-sm font-bold text-black">${item.name}</h4><p class="text-[9px] text-gray-400 mt-1 uppercase text-black">${item.option}</p><span class="font-bold text-xs text-black">S/ ${item.price.toFixed(2)}</span></div>`; 
+            cart.forEach(item => { gTotal += item.price; const imgTag = item.img ? `<img src="${item.img}">` : `<div class="cart-img-placeholder text-black text-black text-black">ALLIN</div>`;
+                const div = document.createElement('div'); div.className = 'flex gap-4 items-center mb-6 text-black text-black text-black'; 
+                div.innerHTML = `<div class="cart-img-box text-black text-black text-black text-black">${imgTag}</div><div class="flex-grow text-black text-black text-black text-black text-black text-black text-black"><h4 class="font-serif text-sm font-bold text-black text-black text-black">${item.name}</h4><p class="text-[9px] text-gray-400 mt-1 uppercase text-black text-black text-black text-black text-black">${item.option}</p><span class="font-bold text-xs text-black text-black text-black text-black text-black">S/ ${item.price.toFixed(2)}</span></div>`; 
                 list.appendChild(div); 
             });
             totalEl.innerText = `S/ ${gTotal.toFixed(2)}`;
